@@ -1,6 +1,0 @@
-Una productora local nos ha solicitado una aplicación sencilla para gestionar las entradas de sus micro-eventos (charlas, talleres y shows pequeños). Nos piden algo práctico y funcional que les permita cargar eventos, vender y devolver entradas, y ver un resumen claro de lo que viene y de lo que ya está agotado. La aplicación debe ser simple de operar y estar protegida por un inicio de sesión básico.
-
-- CRUD de Eventos: Permitir crear, consultar, actualizar y eliminar eventos. Cada evento debe registrar nombre, descripción, fecha, categoría (por ejemplo, “Charla”, “Taller”, “Show”), precio de entrada (entero) y cupos disponibles.
-- Filtrado y Búsqueda: Permitir filtrado de eventos.
-- Generación de Reportes: Mostrar un resumen con: total de eventos registrados, suma de cupos disponibles en todos los eventos y eventos agotados.
-- Autenticación: Proteger el acceso con usuario y contraseña, de modo que solo usuarios autenticados puedan crear, editar, eliminar eventos y registrar ventas/devoluciones.
