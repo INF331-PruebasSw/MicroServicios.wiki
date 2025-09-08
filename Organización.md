@@ -6,8 +6,10 @@
 
 
 ## Evidencia de flujo de trabajo y configuraciones realizadas
-- **Repositorio GitHub:** Se creó un repositorio público llamado `MicroServicios`.  
+- **Repositorio GitHub:** Se creó un repositorio público llamado `MicroServicios` dentro de la organización INF331-PruebasSw.  
 - **Commits y Pull Requests:** Se realizaron commits para registrar cambios de rutas, modelos y templates.  
 - **Entorno virtual:** `venv` usado para aislar dependencias.  
 - **Dependencias:** Instaladas mediante `requirements.txt`.  
-- **Capturas de pantalla:** *(Aquí insertar screenshots de GitHub mostrando commits, configuración de SQLite, terminal con Flask corriendo.)*
+- **Capturas de pantalla:** 
+
+
