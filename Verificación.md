@@ -1,4 +1,4 @@
-# ¿Cómo asegurarías que el programa cumpla el requerimiento? (Verificación)
+# ¿Cómo asegurarías que el programa cumpla el requerimiento?
 
 - **Tests de registro/login:**  
   - Crear usuarios de prueba y verificar que las contraseñas se guarden hasheadas.  
