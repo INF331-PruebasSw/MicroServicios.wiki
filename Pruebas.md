@@ -17,3 +17,5 @@ Entrada al sistema: Datos o acciones a ingresar al sistema.
 Resultado Esperado: Lo que debería ocurrir tras la acción.
 Resultado Obtenido: Lo que realmente ocurrió.
 Fallo o Éxito: Comparación entre esperado y obtenido.
+
+<img width="1045" height="409" alt="image" src="https://github.com/user-attachments/assets/546dfa71-311e-4330-b9a4-05921876af6d" />
