@@ -1,18 +1,18 @@
 # ¿Cómo especificarías mejor el requerimiento?
 
-### Almacenamiento de contraseñas
-**Ubicación:** Las contraseñas se almacenarán en la base de datos SQLite local usando SQLAlchemy.  
-**Motivo:** Facilita pruebas locales y mantiene la persistencia de datos sin necesidad de configurar un servicio externo.
+### Gestión de eventos (CRUD) Crear, consultar, actualizar y eliminar eventos.
+Cada evento debe registrar:
+- Nombre (texto, obligatorio, máximo 100 caracteres)  
+- Descripción (texto, obligatorio)  
+- Fecha y hora (posterior a la fecha actual)  
+- Categoría (Charla, Taller o Show, obligatorio)  
+- Precio de entrada (entero positivo)  
+- Cupos disponibles (entero positivo)  
 
-### Gestión de acceso de usuarios
-La aplicación contará con un sistema de inicio de sesión (login).  
-Los usuarios podrán:  
-- Registrarse con un nombre de usuario único y una contraseña.  
-- Iniciar sesión para acceder a áreas privadas. 
-- Las contraseñas se almacenan hasheadas usando `werkzeug.security` con `pbkdf2:sha256` para asegurar seguridad.
+### Registro de ventas y devoluciones
+- Permitir registrar la venta de entradas, decrementando los cupos disponibles. No se puede vender más entradas de las disponibles.  
+- Permitir registrar devoluciones de entradas, incrementando los cupos disponibles sin superar la capacidad máxima. No se puede devolver más entradas que las vendidas.  
 
-### Medidas de seguridad para contraseñas
-- **Hashing seguro:** SHA256 con salt para que las contraseñas no se guarden en texto plano.  
-- **No reversible:** Las contraseñas originales no pueden recuperarse, solo verificarse mediante comparación de hashes.  
-- **Protección de sesión:** Uso de Flask-Login para manejar sesiones de usuario autenticadas.
-
+### Filtrado y busqueda de eventos
+- Permitir filtrar por título y categoría.  
+- Mostrar solo eventos que coincidan con los criterios.  
