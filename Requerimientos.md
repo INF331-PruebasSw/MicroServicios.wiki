@@ -59,17 +59,17 @@
 
 El proyecto está organizado de manera modular y clara para facilitar su mantenimiento y colaboración:
 
-MicroEventos/
-│
-├─ templates/
-├─ instance/
+MicroEventos/  
+│  
+├─ templates/  
+├─ instance/  
 ├─ static/    
-├─ app.py 
-├─ models.py    
-├─ routes.py        
-├─ venv/ 
-├─ README.txt             
-└─ requirements.txt     
+├─ app.py   
+├─ models.py      
+├─ routes.py         
+├─ venv/   
+├─ README.txt               
+└─ requirements.txt       
 
 #### Flujo de trabajo
 - Paradigma de gestión de código: Git Flow
