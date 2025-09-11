@@ -18,4 +18,6 @@ Resultado Esperado: Lo que debería ocurrir tras la acción.
 Resultado Obtenido: Lo que realmente ocurrió.
 Fallo o Éxito: Comparación entre esperado y obtenido.
 
-<img width="1045" height="409" alt="image" src="https://github.com/user-attachments/assets/546dfa71-311e-4330-b9a4-05921876af6d" />
+<img width="878" height="565" alt="image" src="https://github.com/user-attachments/assets/f6f22f95-72f0-43aa-b289-ee73fedc3640" />
+
+<img width="1287" height="528" alt="image" src="https://github.com/user-attachments/assets/7241d467-90ab-43d4-bb74-c7e8a155d7b3" />
